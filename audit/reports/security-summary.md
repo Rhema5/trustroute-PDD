@@ -1,15 +1,15 @@
 # TrustRoute — Security Audit Summary
-**Date:** 2026-11-23 10:22 UTC
+**Date:** 2026-11-30 11:09 UTC
 **Repository:** https://github.com/Rhema5/trustroute-PDD
 **Overall Score:** 72/100
 
 ## Scans Completed
 | Tool | Type | Status |
 |------|------|--------|
-| npm audit | Dependency Vulnerabilities | Run 30 |
-| Semgrep | SAST / Code Analysis | Run 30 |
-| Gitleaks | Secret Scanning | Run 30 |
-| Trivy | Filesystem Vulnerabilities | Run 30 |
+| npm audit | Dependency Vulnerabilities | Run 31 |
+| Semgrep | SAST / Code Analysis | Run 31 |
+| Gitleaks | Secret Scanning | Run 31 |
+| Trivy | Filesystem Vulnerabilities | Run 31 |
 
 ## Top Critical Findings
 | ID | Severity | Title |
@@ -29,9 +29,9 @@
 | Firebase Security Best Practices | Partial (App Check disabled) |
 
 ## Artifacts
-- npm-audit-30: Dependency CVEs
-- semgrep-sast-30: SAST findings
-- trivy-scan-30: Filesystem vulnerabilities
+- npm-audit-31: Dependency CVEs
+- semgrep-sast-31: SAST findings
+- trivy-scan-31: Filesystem vulnerabilities
 
 ## Recommendation
 Do NOT deploy to production until SEC-001 (Razorpay key_secret exposure) is resolved.
