@@ -1,10 +1,10 @@
 # k6 Load Test Summary
-**Date:** Tue Dec 22 10:38:18 UTC 2026
+**Date:** Wed Dec 23 10:39:44 UTC 2026
 **Target:** https://rhema5.github.io/trustroute-PDD/
 
 | Metric | Value |
 |--------|-------|
-| Requests/sec | 103.0 req/s |
-| Avg Response | 3ms |
-| P95 Response | 4ms |
+| Requests/sec | 103.1 req/s |
+| Avg Response | 7ms |
+| P95 Response | 8ms |
 | Error Rate | 0.00% |
